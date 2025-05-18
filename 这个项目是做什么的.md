@@ -1,1 +1,0 @@
-本项目意在为用户提供一加系设备的KSU(包括其分支)+SUSFS的Kernel build
